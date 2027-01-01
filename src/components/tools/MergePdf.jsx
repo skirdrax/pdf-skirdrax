@@ -196,7 +196,7 @@ export default function MergePdf() {
                 {isMerging ? 'Sedang Menggabungkan PDF...' : `Gabungkan ${files.length} File PDF Sekarang`}
               </button>
             ) : (
-              <button className="neo-btn" style={{ flex: 1, background: '#3b82f6' }} onClick={handleDownload}>
+              <button className="neo-btn" style={{ flex: 1, background: '#10b981' }} onClick={handleDownload}>
                 <Download size={18} /> Download Berkas PDF Gabungan
               </button>
             )}

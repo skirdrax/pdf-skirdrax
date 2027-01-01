@@ -143,7 +143,7 @@ export default function App() {
             SKIRDRAX <span style={{ color: 'var(--brand-primary)' }}>PDF CONVERTER</span>
           </div>
           <p style={{ fontSize: '0.85rem' }}>
-            Dibuat dengan gaya Neo-Brutalism & Blue Theme. 100% Open & Client-side Document Suite.
+            Dibuat dengan gaya Neo-Brutalism & Emerald Theme. 100% Open & Client-side Document Suite.
           </p>
         </div>
       </footer>

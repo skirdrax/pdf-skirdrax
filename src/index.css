@@ -1,5 +1,5 @@
 /* ==========================================================================
-   NEO-BRUTALISM DESIGN SYSTEM (Blue & Slate Theme)
+   NEO-BRUTALISM DESIGN SYSTEM (Emerald / Mint & Slate Theme)
    Author: Skirdrax PDF
    ========================================================================== */
 
@@ -9,11 +9,11 @@
   --bg-surface: #ffffff;
   --bg-secondary: #e5eaf0;
   
-  /* Blue Brand Accents (Matte, non-neon, high contrast) */
-  --brand-primary: #3b82f6;      /* Crisp Blue */
-  --brand-primary-hover: #2563eb;
-  --brand-light: #dbeafe;        /* Soft Blue */
-  --brand-dark: #1e3a8a;         /* Deep Blue */
+  /* Emerald & Mint Brand Accents (Matte, non-neon, high contrast) */
+  --brand-primary: #10b981;      /* Crisp Emerald */
+  --brand-primary-hover: #059669;
+  --brand-light: #d1fae5;        /* Mint soft */
+  --brand-dark: #064e3b;         /* Deep Forest */
   
   /* Accent Secondary */
   --accent-amber: #f59e0b;
@@ -48,10 +48,10 @@
   --bg-surface: #1e293b;         /* Slate 800 */
   --bg-secondary: #334155;       /* Slate 700 */
   
-  --brand-primary: #3b82f6;      /* Bright Blue */
-  --brand-primary-hover: #60a5fa;
-  --brand-light: #1e3a8a;        /* Dark Blue tint */
-  --brand-dark: #eff6ff;
+  --brand-primary: #10b981;      /* Bright Emerald */
+  --brand-primary-hover: #34d399;
+  --brand-light: #064e3b;        /* Dark Emerald tint */
+  --brand-dark: #ecfdf5;
   
   --text-main: #f8fafc;          /* Slate 50 */
   --text-muted: #cbd5e1;         /* Slate 300 */

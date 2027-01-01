@@ -133,7 +133,7 @@ export default function PdfToWord() {
                 {isConverting ? 'Sedang Mengonversi...' : 'Konversi ke Word (.docx)'}
               </button>
             ) : (
-              <button className="neo-btn" style={{ flex: 1, background: '#3b82f6' }} onClick={handleDownload}>
+              <button className="neo-btn" style={{ flex: 1, background: '#10b981' }} onClick={handleDownload}>
                 <Download size={18} /> Download File Word (.docx)
               </button>
             )}
