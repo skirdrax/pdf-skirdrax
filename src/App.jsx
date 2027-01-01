@@ -36,7 +36,7 @@ export default function App() {
   };
 
   const tools = [
-    { id: 'image-to-pdf', label: 'Gambar tes ke PDF', icon: ImageIcon, badge: 'Populer' },
+    { id: 'image-to-pdf', label: 'Gambar ke PDF', icon: ImageIcon, badge: 'Populer' },
     { id: 'word-to-pdf', label: 'Word ke PDF', icon: FileText, badge: '.docx' },
     { id: 'pdf-to-word', label: 'PDF ke Word', icon: FileCode, badge: 'Ekstrak' },
     { id: 'pdf-to-image', label: 'PDF ke Gambar', icon: ImageIcon, badge: 'PNG/JPG' },
